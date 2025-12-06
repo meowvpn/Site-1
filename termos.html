@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEOW TV — Termos e Privacidade</title>
+
+<style>
+/* =============================== */
+/*      ESTILO GERAL (DARK)        */
+/* =============================== */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #0d0d0f;
+    color: #e4e4e8;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #7a0cff, #b100ff, #ff009d);
+    padding: 50px 20px;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 0 8px #000;
+}
+header h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+/* =============================== */
+/*               TABS              */
+/* =============================== */
+.tabs-container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #16161a;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 0, 190, 0.15);
+    padding: 0;
+}
+
+.tabs-header {
+    display: flex;
+    overflow-x: auto;
+    border-bottom: 2px solid #222;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: 600;
+    background: #16161a;
+    color: #c7c7cc;
+    transition: 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+.tab-btn:hover {
+    background: #1e1e24;
+}
+
+.tab-btn.active {
+    color: #fff;
+    border-bottom: 3px solid #b100ff;
+    background: #1a1a20;
+}
+
+/* =============================== */
+/*          CONTEÚDO DAS TABS      */
+/* =============================== */
+.tab-content {
+    display: none;
+    padding: 25px 20px;
+    animation: fade 0.4s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* TITULOS */
+h2 {
+    color: #ff4dd6;
+    margin-top: 0;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    background: #111;
+    color: #777;
+}
+
+
+/* LINKS */
+a {
+    color: #ff4dd6;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>MEOW TV — Termos de Uso & Política de Privacidade</h1>
+    <p>Última atualização: 2025</p>
+</header>
+
+<div class="tabs-container">
+    <div class="tabs-header">
+        <div class="tab-btn active" onclick="openTab('termos')">Termos de Uso</div>
+        <div class="tab-btn" onclick="openTab('privacidade')">Privacidade</div>
+        <div class="tab-btn" onclick="openTab('legal')">Aviso Legal IPTV</div>
+        <div class="tab-btn" onclick="openTab('contato')">Contato</div>
+    </div>
+
+    <!-- ======================== -->
+    <!--       TERMOS DE USO      -->
+    <!-- ======================== -->
+    <div id="termos" class="tab-content active">
+        <h2>1. Termos de Uso</h2>
+        <p>Ao acessar a plataforma <strong>MEOW TV</strong>, você concorda com as regras aqui descritas. Caso não concorde, interrompa o uso imediatamente.</p>
+
+        <h3>1.1 Uso Permitido</h3>
+        <ul>
+            <li>Uso pessoal e não comercial;</li>
+            <li>Proibido compartilhar credenciais;</li>
+            <li>Proibido restream, gravação, redistribuição;</li>
+            <li>Proibido burlar sistemas de segurança;</li>
+            <li>Proibido revender acessos sem autorização.</li>
+        </ul>
+
+        <h3>1.2 Funcionamento & Serviço</h3>
+        <p>A MEOW TV pode alterar, remover ou adicionar canais, servidores, filmes e funcionalidades sem aviso prévio.</p>
+
+        <h3>1.3 Assinaturas</h3>
+        <p>O pagamento oferece acesso temporário à plataforma, não sendo compra de conteúdo, propriedade ou licença dos canais exibidos.</p>
+    </div>
+
+    <!-- ======================== -->
+    <!--     POLÍTICA DE PRIV     -->
+    <!-- ======================== -->
+    <div id="privacidade" class="tab-content">
+        <h2>2. Política de Privacidade (LGPD)</h2>
+
+        <h3>2.1 Dados Coletados</h3>
+        <ul>
+            <li>Nome / Apelido;</li>
+            <li>E-mail, telefone;</li>
+            <li>IP e informações do dispositivo;</li>
+            <li>ID interno;</li>
+            <li>Registros de acesso;</li>
+            <li>Dados de pagamento via terceiros (ex: Mercado Pago).</li>
+        </ul>
+
+        <h3>2.2 Uso dos Dados</h3>
+        <p>Os dados são usados para:</p>
+        <ul>
+            <li>Ativar a assinatura;</li>
+            <li>Garantir segurança da conta;</li>
+            <li>Atendimento e suporte;</li>
+            <li>Prevenção de fraudes.</li>
+        </ul>
+
+        <h3>2.3 Direitos do Usuário</h3>
+        <p>Você pode solicitar:</p>
+        <ul>
+            <li>Exclusão de conta;</li>
+            <li>Correção de dados;</li>
+            <li>Informações sobre o uso dos dados.</li>
+        </ul>
+    </div>
+
+    <!-- ======================== -->
+    <!--      AVISO LEGAL IPTV    -->
+    <!-- ======================== -->
+    <div id="legal" class="tab-content">
+        <h2>3. Aviso Legal — IPTV</h2>
+        <p>A MEOW TV é uma plataforma intermediadora de tecnologia e não hospeda, distribui ou armazena qualquer arquivo de mídia em seus servidores.</p>
+
+        <h3>3.1 Conteúdo</h3>
+        <p>Todo conteúdo exibido é proveniente de fontes públicas, parceiros e provedores responsáveis.</p>
+
+        <h3>3.2 Responsabilidade</h3>
+        <p>A MEOW TV não possui controle sobre transmissões, conteúdo de terceiros ou eventuais instabilidades.</p>
+
+        <h3>3.3 Uso Sob Risco do Usuário</h3>
+        <ul>
+            <li>A qualidade depende da internet do usuário;</li>
+            <li>Conteúdos podem ser removidos a qualquer momento;</li>
+            <li>A plataforma não garante disponibilidade 24/7.</li>
+        </ul>
+    </div>
+
+    <!-- ======================== -->
+    <!--         CONTATO          -->
+    <!-- ======================== -->
+    <div id="contato" class="tab-content">
+        <h2>4. Contato</h2>
+        <p>Para suporte ou dúvidas:</p>
+
+        <p><strong>Email:</strong> meowvpnoficial@gmail.com</p>
+        <p><strong>WhatsApp:</strong> (91) 99178-2362</p>
+    </div>
+</div>
+
+<footer>
+    © 2025 MEOW TV — Todos os direitos reservados.
+</footer>
+
+<script>
+function openTab(tabId) {
+    let tabs = document.querySelectorAll(".tab-content");
+    let buttons = document.querySelectorAll(".tab-btn");
+
+    tabs.forEach(t => t.classList.remove("active"));
+    buttons.forEach(b => b.classList.remove("active"));
+
+    document.getElementById(tabId).classList.add("active");
+    event.target.classList.add("active");
+}
+</script>
+
+</body>
+</html>
